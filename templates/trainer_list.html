@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Trainer List</h2>
+
+<table>
+    <tr>
+        <th>Full Name</th>
+        <th>Expertise</th>
+        <th>Email</th>
+        <th>Trainer Photo</th>
+    </tr>
+
+    {% for trainer in trainers %}
+    <tr>
+        <td>{{ trainer.first_name }} {{ trainer.last_name }}</td>
+        <td>{{ trainer.expertise }}</td>
+        <td>{{ trainer.email }}</td>
+        <td>
+            {% if trainer.trainer_pic %}
+                <img src="{{ trainer.trainer_pic.url }}" alt="Trainer Image">
+            {% else %}
+                No Image
+            {% endif %}
+        </td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

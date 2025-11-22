@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 style="text-align:center;">TechLearn Academy - Dashboard</h1>
+
+<table>
+    <tr>
+        <th>Title</th>
+        <th>Count</th>
+    </tr>
+    <tr>
+        <td>Total Courses</td>
+        <td>{{ total_courses }}</td>
+    </tr>
+    <tr>
+        <td>Total Trainers</td>
+        <td>{{ total_trainers }}</td>
+    </tr>
+    <tr>
+        <td>Total Students</td>
+        <td>{{ total_students }}</td>
+    </tr>
+</table>
+{% endblock %}

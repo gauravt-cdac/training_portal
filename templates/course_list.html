@@ -1,0 +1,30 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h2>Course List</h2>
+
+<table>
+    <tr>
+        <th>Course Name</th>
+        <th>Duration (Weeks)</th>
+        <th>Course Image</th>
+        <th>Description</th>
+    </tr>
+
+    {% for course in courses %}
+    <tr>
+        <td>{{ course.course_name }}</td>
+        <td>{{ course.duration }}</td>
+        <td>
+            {% if course.course_image %}
+                <img src="{{ course.course_image.url }}" alt="Course Image">
+            {% else %}
+                No Image
+            {% endif %}
+        </td>
+        <td>{{ course.description }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

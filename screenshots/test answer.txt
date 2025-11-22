@@ -1,0 +1,19 @@
+1. Explain in your own simple words, what kind of queries would you like to perform on
+Students, Courses, or Trainers? -
+- find the student.
+- filter the student as per perticular course
+- count of student as per the course
+- total trainers available to teach count teacher
+- filter based on duration less than 10 hours cours
+- filter out inactive students
+- filter in ascending order as per course duration less to high
+
+2. Explain in your own simple words, if you were building this for a real institute, what
+feature would you add next? -
+- to mark the attendance of student teacher as well
+- add fees section for course
+- add assignment feature to upload home work
+- course watch time tracking 
+- trainer feedback from student
+- student rating for trainer
+- marks feature for student exam.
